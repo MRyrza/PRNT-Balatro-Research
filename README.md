@@ -4,6 +4,7 @@
 
 > 不是 PRNT 官方仓库；实验只使用 PRNT 自训，**没有使用 AnteZero**。
 > 详细过程、环境坑位、直播链路和逐日记录见 [execution-report.md](execution-report.md)。
+> 模型 checkpoint 以 [GitHub Release v1.0.0](https://github.com/MRyrza/PRNT-Balatro-Research/releases/tag/v1.0.0) 资产发布；文件映射与 SHA-256 见 [WEIGHTS.md](WEIGHTS.md)。
 
 ## 主要结果
 
@@ -77,14 +78,16 @@ PRNT 自带的 [search.py](https://github.com/njiedev/PRNT/blob/main/src/prnt/se
 | `stream/` | overlay HTML/server/config、直播战绩、OBS 场景截图；不含录屏 |
 | `PRNT/runs/*/{config.json,metrics.jsonl}` | 各阶段/Blue Gold 配置与训练指标；仅小文本 |
 | `LICENSES/` | 上游 PRNT 的 MIT 许可与第三方说明 |
+| [WEIGHTS.md](WEIGHTS.md) | 模型 checkpoint 的 Release 资产清单、原路径映射与 SHA-256 |
+
+**模型权重**：不放进 Git 树，而是作为 [GitHub Release v1.0.0](https://github.com/MRyrza/PRNT-Balatro-Research/releases/tag/v1.0.0) 的 11 个资产发布（共约 614.9 MB）：stage1–4 的 `best.pt`/`latest.pt`、`blue_gold1` 的 `best.pt`/`latest.pt`，以及早期 `demo-ckpt-10.49M.pt`。文件映射与 SHA-256 见 [WEIGHTS.md](WEIGHTS.md)。
 
 **未包含**（体积/隐私原因）：
 
-- PRNT 模型权重（每个 `best.pt` / `latest.pt` 约 56–59 MB；各 run 共 112 MB；阶段 4 / Blue Gold / 阶段 1 等）；
 - 完整 PRNT 源码仓库（用 `git clone https://github.com/njiedev/PRNT.git && git checkout e10c2ec` 获取）；
 - `.venv`、Rust `target/`、Qwen2.5-1.5B 模型文件、第三方 `refs/balatro-ai` clone、录屏与个人存档。
 
-> 文档中若有指向 `PRNT/runs/*/latest.pt` 等权重的链接，请按此说明理解为“未随仓库发布”。如需复现实验，可按 [execution-report.md](execution-report.md) 的命令在本机重新训练，或另行发布权重到 GitHub Release / Hugging Face。
+> 文档中若有指向 `PRNT/runs/*/latest.pt` 等权重的链接，原路径文件不在 Git 树中；请从 [Release v1.0.0](https://github.com/MRyrza/PRNT-Balatro-Research/releases/tag/v1.0.0) 下载对应资产（映射见 [WEIGHTS.md](WEIGHTS.md)）。如需完整复现，可按 [execution-report.md](execution-report.md) 的命令在本机重新训练。
 
 ## 评估口径与注意事项
 
