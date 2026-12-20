@@ -1,0 +1,3 @@
+﻿# 2026-12-19T19:24:52.5556292+08:00
+E:\model\PRNT\.venv\Scripts\python.exe -u -m prnt.train --run-dir "E:\model\PRNT\runs\stage4" --resume "E:\model\PRNT\runs\stage3\latest.pt" --backs all --stakes 6,7,8,8 --total-steps 150000000 --num-envs 512 --num-threads 16 --rollout-steps 128 --ppo-epochs 1 --minibatch-size 4096 --microbatch-size 1024 --d-model 256 --n-layers 4 --lr-muon 2.5e-4 --lr-adam 1.25e-4 --ent-tac 0.0015 --ent-mac 0.0015 --eval-all-decks --eval-stake 8 --lr-plateau-patience 10 --lr-min-scale 0.25
+# from README stage 4; --compile omitted (no Windows Triton); resumes from stage3 latest.pt

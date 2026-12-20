@@ -1,0 +1,13 @@
+{
+    "label":  "直播战绩 · 金注 Blue Deck",
+    "wins":  0,
+    "losses":  13,
+    "aborted":  0,
+    "win_streak":  0,
+    "loss_streak":  13,
+    "note":  "仅直播展示 · 不计入模型评测",
+    "previous_label":  "前批金注轮换",
+    "previous_wins":  1,
+    "previous_losses":  46,
+    "previous_aborted":  1
+}

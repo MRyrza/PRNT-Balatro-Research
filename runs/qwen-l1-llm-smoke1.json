@@ -1,0 +1,108 @@
+{
+  "mode": "qwen_l1_rerank",
+  "checkpoint": "E:\\model\\PRNT\\runs\\stage4\\best.pt",
+  "weights": "ema",
+  "back": "b_blue",
+  "stake": 8,
+  "limit": 1,
+  "every": 5,
+  "seed_indices": [
+    0
+  ],
+  "seeds": [
+    "M8AS9OZ8"
+  ],
+  "topk": 5,
+  "llm_model": "E:\\model\\models\\Qwen2.5-1.5B-Instruct",
+  "wins": 0,
+  "n": 1,
+  "win_rate": 0.0,
+  "mean_ante": 2.0,
+  "mean_rounds": 1.0,
+  "outcomes": [
+    false
+  ],
+  "ante": [
+    2.0
+  ],
+  "rounds": [
+    1.0
+  ],
+  "total_llm_calls": 5,
+  "total_overrides": 5,
+  "invalid_responses": 0,
+  "avg_llm_latency_s": 0.08009600639343262,
+  "elapsed_s": 0.8498351573944092,
+  "per_game": [
+    {
+      "seed": "M8AS9OZ8",
+      "won": false,
+      "ante": 2.0,
+      "rounds": 1.0,
+      "steps": 31,
+      "llm_calls": 5,
+      "overrides": 5,
+      "invalid": 0
+    }
+  ],
+  "override_examples": [
+    {
+      "seed": "M8AS9OZ8",
+      "step": 0,
+      "phase": "blind_select",
+      "chosen_label": "B. Skip Blind (Rare Tag)",
+      "prnt_label": "A. Select Small Blind",
+      "candidate_labels": [
+        "A. Select Small Blind",
+        "B. Skip Blind (Rare Tag)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 1,
+      "phase": "blind_select",
+      "chosen_label": "B. Skip Blind (Coupon Tag)",
+      "prnt_label": "A. Select Big Blind",
+      "candidate_labels": [
+        "A. Select Big Blind",
+        "B. Skip Blind (Coupon Tag)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 10,
+      "phase": "shop",
+      "chosen_label": "C. Next Round",
+      "prnt_label": "A. Redeem Hieroglyph ($10)",
+      "candidate_labels": [
+        "A. Redeem Hieroglyph ($10)",
+        "B. Open Buffoon Pack ($0)",
+        "C. Next Round",
+        "D. Reroll Shop ($5)",
+        "E. Buy Baron ($0)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 11,
+      "phase": "blind_select",
+      "chosen_label": "B. Skip Blind (Skip Tag)",
+      "prnt_label": "A. Select Small Blind",
+      "candidate_labels": [
+        "A. Select Small Blind",
+        "B. Skip Blind (Skip Tag)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 12,
+      "phase": "blind_select",
+      "chosen_label": "B. Skip Blind (Skip Tag)",
+      "prnt_label": "A. Select Big Blind",
+      "candidate_labels": [
+        "A. Select Big Blind",
+        "B. Skip Blind (Skip Tag)"
+      ]
+    }
+  ]
+}

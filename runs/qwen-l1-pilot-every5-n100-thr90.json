@@ -1,0 +1,2660 @@
+{
+  "mode": "qwen_l1_rerank",
+  "checkpoint": "E:\\model\\PRNT\\runs\\stage4\\best.pt",
+  "weights": "ema",
+  "back": "b_blue",
+  "stake": 8,
+  "limit": 100,
+  "every": 5,
+  "seed_indices": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175,
+    180,
+    185,
+    190,
+    195,
+    200,
+    205,
+    210,
+    215,
+    220,
+    225,
+    230,
+    235,
+    240,
+    245,
+    250,
+    255,
+    260,
+    265,
+    270,
+    275,
+    280,
+    285,
+    290,
+    295,
+    300,
+    305,
+    310,
+    315,
+    320,
+    325,
+    330,
+    335,
+    340,
+    345,
+    350,
+    355,
+    360,
+    365,
+    370,
+    375,
+    380,
+    385,
+    390,
+    395,
+    400,
+    405,
+    410,
+    415,
+    420,
+    425,
+    430,
+    435,
+    440,
+    445,
+    450,
+    455,
+    460,
+    465,
+    470,
+    475,
+    480,
+    485,
+    490,
+    495
+  ],
+  "seeds": [
+    "M8AS9OZ8",
+    "NFHJOELR",
+    "HP4BC8ID",
+    "HNLVN9A7",
+    "CMYNV7HU",
+    "GKKEJTW9",
+    "UMVKLU3N",
+    "AZMBBVET",
+    "QB8AV6KR",
+    "PEEUCTFK",
+    "3C62GFK8",
+    "X2XP8FC6",
+    "76RA4ACX",
+    "S1TSI3WC",
+    "HQLULLDY",
+    "XWDYQZJX",
+    "65YOE85Y",
+    "OPZ5DNMC",
+    "X9Y2U5KF",
+    "O8ZJGJ8X",
+    "OZUY94DY",
+    "V7DHCZ1I",
+    "FGV3OL4H",
+    "ST8OUP89",
+    "XTOGUBHG",
+    "AY88E8ES",
+    "P91RENOK",
+    "V96EF97H",
+    "8GSZ6EPD",
+    "QDWGGGXU",
+    "U2A94SDO",
+    "FAZEJ3U1",
+    "DGI24X6P",
+    "AJKDVV84",
+    "RP3G89H2",
+    "6GL7LW9H",
+    "SX9TI4LB",
+    "BMLB5BX9",
+    "ZL8A1HVC",
+    "3VVSBMB6",
+    "7BIAQV6Q",
+    "9FM7WD12",
+    "4JD1DJLU",
+    "YGE33VR4",
+    "YIUOR6YE",
+    "385YURAW",
+    "NMU131EX",
+    "FQLAUS7J",
+    "O1JU492Z",
+    "PT9XVK7Z",
+    "PFAXWBN7",
+    "3RMAPT1Q",
+    "NBP7JPZB",
+    "XXNW1QZJ",
+    "HUY2OPVU",
+    "BG2HQ7XQ",
+    "PU8XE9UK",
+    "51GVB4G2",
+    "BKUQAMON",
+    "DHT3N4EG",
+    "73OOHO59",
+    "YID9PN6B",
+    "GOJRFG9I",
+    "FTXXX7QS",
+    "8UJEQ4UZ",
+    "DWVMO7W8",
+    "TKOHKTDU",
+    "9TQXCBG5",
+    "M3GENNM6",
+    "ZZPEQ1QP",
+    "GDKDVLWL",
+    "U7ZCKW6Z",
+    "4EE3MZNF",
+    "1VCDD6F8",
+    "HF5S5UZU",
+    "AGHZ9B4T",
+    "7UQEQCMF",
+    "3TGQNVC1",
+    "12XUNAII",
+    "GA79832A",
+    "5CZABHBG",
+    "8KHLTPVQ",
+    "ES46D6MN",
+    "TQGMV27K",
+    "KU8W39YA",
+    "OVNHZ8TF",
+    "I3UR2928",
+    "VQJAI6FM",
+    "59P95GMO",
+    "PVQ4G1VL",
+    "DZPE3F9L",
+    "M1OITSOD",
+    "Y4U63AKP",
+    "VNTCX5HI",
+    "BT3RNXUH",
+    "STH9YAYW",
+    "Q3OURC55",
+    "JNTEDC8W",
+    "KSQS662T",
+    "KW62SDT9"
+  ],
+  "topk": 5,
+  "llm_model": "E:\\model\\models\\Qwen2.5-1.5B-Instruct",
+  "wins": 13,
+  "n": 100,
+  "win_rate": 0.13,
+  "mean_ante": 5.65,
+  "mean_rounds": 16.08,
+  "outcomes": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+  ],
+  "ante": [
+    5.0,
+    1.0,
+    4.0,
+    6.0,
+    5.0,
+    7.0,
+    5.0,
+    7.0,
+    9.0,
+    4.0,
+    8.0,
+    6.0,
+    9.0,
+    3.0,
+    4.0,
+    8.0,
+    5.0,
+    9.0,
+    4.0,
+    3.0,
+    9.0,
+    3.0,
+    6.0,
+    4.0,
+    2.0,
+    8.0,
+    9.0,
+    9.0,
+    6.0,
+    4.0,
+    1.0,
+    6.0,
+    7.0,
+    5.0,
+    4.0,
+    4.0,
+    6.0,
+    5.0,
+    9.0,
+    9.0,
+    8.0,
+    5.0,
+    7.0,
+    3.0,
+    5.0,
+    7.0,
+    5.0,
+    1.0,
+    7.0,
+    6.0,
+    9.0,
+    6.0,
+    4.0,
+    8.0,
+    4.0,
+    4.0,
+    8.0,
+    5.0,
+    6.0,
+    8.0,
+    6.0,
+    5.0,
+    5.0,
+    8.0,
+    5.0,
+    8.0,
+    9.0,
+    5.0,
+    6.0,
+    1.0,
+    5.0,
+    7.0,
+    6.0,
+    6.0,
+    4.0,
+    3.0,
+    8.0,
+    7.0,
+    4.0,
+    6.0,
+    2.0,
+    5.0,
+    5.0,
+    9.0,
+    2.0,
+    5.0,
+    2.0,
+    4.0,
+    3.0,
+    5.0,
+    6.0,
+    4.0,
+    9.0,
+    7.0,
+    6.0,
+    8.0,
+    5.0,
+    5.0,
+    9.0,
+    6.0
+  ],
+  "rounds": [
+    17.0,
+    1.0,
+    11.0,
+    16.0,
+    14.0,
+    23.0,
+    16.0,
+    23.0,
+    24.0,
+    10.0,
+    22.0,
+    17.0,
+    24.0,
+    8.0,
+    11.0,
+    21.0,
+    19.0,
+    27.0,
+    12.0,
+    8.0,
+    27.0,
+    8.0,
+    15.0,
+    11.0,
+    5.0,
+    23.0,
+    24.0,
+    24.0,
+    16.0,
+    9.0,
+    1.0,
+    16.0,
+    23.0,
+    14.0,
+    11.0,
+    12.0,
+    19.0,
+    14.0,
+    27.0,
+    30.0,
+    23.0,
+    14.0,
+    20.0,
+    7.0,
+    14.0,
+    19.0,
+    14.0,
+    2.0,
+    20.0,
+    17.0,
+    24.0,
+    19.0,
+    11.0,
+    23.0,
+    10.0,
+    11.0,
+    23.0,
+    12.0,
+    16.0,
+    26.0,
+    16.0,
+    17.0,
+    14.0,
+    22.0,
+    14.0,
+    26.0,
+    24.0,
+    14.0,
+    20.0,
+    2.0,
+    13.0,
+    19.0,
+    19.0,
+    17.0,
+    14.0,
+    8.0,
+    22.0,
+    19.0,
+    11.0,
+    17.0,
+    5.0,
+    17.0,
+    12.0,
+    24.0,
+    4.0,
+    14.0,
+    5.0,
+    11.0,
+    8.0,
+    14.0,
+    22.0,
+    10.0,
+    27.0,
+    19.0,
+    17.0,
+    23.0,
+    14.0,
+    13.0,
+    24.0,
+    19.0
+  ],
+  "total_llm_calls": 1748,
+  "total_overrides": 1375,
+  "invalid_responses": 0,
+  "macro_multi": 13652,
+  "macro_multi_by_phase": {
+    "blind_select": 1686,
+    "shop": 7011
+  },
+  "eligible_by_phase": {
+    "blind_select": 17,
+    "shop": 2246
+  },
+  "avg_llm_latency_s": 0.04769709140266925,
+  "elapsed_s": 177.23613452911377,
+  "per_game": [
+    {
+      "seed": "M8AS9OZ8",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 17.0,
+      "steps": 225,
+      "llm_calls": 23,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "NFHJOELR",
+      "won": false,
+      "ante": 1.0,
+      "rounds": 1.0,
+      "steps": 26,
+      "llm_calls": 0,
+      "overrides": 0,
+      "invalid": 0
+    },
+    {
+      "seed": "HP4BC8ID",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 130,
+      "llm_calls": 13,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "HNLVN9A7",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 16.0,
+      "steps": 244,
+      "llm_calls": 18,
+      "overrides": 15,
+      "invalid": 0
+    },
+    {
+      "seed": "CMYNV7HU",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 185,
+      "llm_calls": 15,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "GKKEJTW9",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 23.0,
+      "steps": 300,
+      "llm_calls": 32,
+      "overrides": 26,
+      "invalid": 0
+    },
+    {
+      "seed": "UMVKLU3N",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 16.0,
+      "steps": 182,
+      "llm_calls": 12,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "AZMBBVET",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 23.0,
+      "steps": 259,
+      "llm_calls": 26,
+      "overrides": 21,
+      "invalid": 0
+    },
+    {
+      "seed": "QB8AV6KR",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 296,
+      "llm_calls": 30,
+      "overrides": 24,
+      "invalid": 0
+    },
+    {
+      "seed": "PEEUCTFK",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 10.0,
+      "steps": 120,
+      "llm_calls": 8,
+      "overrides": 6,
+      "invalid": 0
+    },
+    {
+      "seed": "3C62GFK8",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 22.0,
+      "steps": 267,
+      "llm_calls": 21,
+      "overrides": 18,
+      "invalid": 0
+    },
+    {
+      "seed": "X2XP8FC6",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 17.0,
+      "steps": 249,
+      "llm_calls": 15,
+      "overrides": 12,
+      "invalid": 0
+    },
+    {
+      "seed": "76RA4ACX",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 322,
+      "llm_calls": 44,
+      "overrides": 34,
+      "invalid": 0
+    },
+    {
+      "seed": "S1TSI3WC",
+      "won": false,
+      "ante": 3.0,
+      "rounds": 8.0,
+      "steps": 101,
+      "llm_calls": 2,
+      "overrides": 2,
+      "invalid": 0
+    },
+    {
+      "seed": "HQLULLDY",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 150,
+      "llm_calls": 6,
+      "overrides": 3,
+      "invalid": 0
+    },
+    {
+      "seed": "XWDYQZJX",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 21.0,
+      "steps": 229,
+      "llm_calls": 25,
+      "overrides": 23,
+      "invalid": 0
+    },
+    {
+      "seed": "65YOE85Y",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 19.0,
+      "steps": 218,
+      "llm_calls": 24,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "OPZ5DNMC",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 27.0,
+      "steps": 303,
+      "llm_calls": 19,
+      "overrides": 16,
+      "invalid": 0
+    },
+    {
+      "seed": "X9Y2U5KF",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 12.0,
+      "steps": 106,
+      "llm_calls": 9,
+      "overrides": 9,
+      "invalid": 0
+    },
+    {
+      "seed": "O8ZJGJ8X",
+      "won": false,
+      "ante": 3.0,
+      "rounds": 8.0,
+      "steps": 104,
+      "llm_calls": 6,
+      "overrides": 4,
+      "invalid": 0
+    },
+    {
+      "seed": "OZUY94DY",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 27.0,
+      "steps": 350,
+      "llm_calls": 29,
+      "overrides": 22,
+      "invalid": 0
+    },
+    {
+      "seed": "V7DHCZ1I",
+      "won": false,
+      "ante": 3.0,
+      "rounds": 8.0,
+      "steps": 79,
+      "llm_calls": 6,
+      "overrides": 5,
+      "invalid": 0
+    },
+    {
+      "seed": "FGV3OL4H",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 15.0,
+      "steps": 198,
+      "llm_calls": 20,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "ST8OUP89",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 117,
+      "llm_calls": 7,
+      "overrides": 6,
+      "invalid": 0
+    },
+    {
+      "seed": "XTOGUBHG",
+      "won": false,
+      "ante": 2.0,
+      "rounds": 5.0,
+      "steps": 41,
+      "llm_calls": 0,
+      "overrides": 0,
+      "invalid": 0
+    },
+    {
+      "seed": "AY88E8ES",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 23.0,
+      "steps": 400,
+      "llm_calls": 37,
+      "overrides": 33,
+      "invalid": 0
+    },
+    {
+      "seed": "P91RENOK",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 297,
+      "llm_calls": 17,
+      "overrides": 15,
+      "invalid": 0
+    },
+    {
+      "seed": "V96EF97H",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 320,
+      "llm_calls": 39,
+      "overrides": 31,
+      "invalid": 0
+    },
+    {
+      "seed": "8GSZ6EPD",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 16.0,
+      "steps": 197,
+      "llm_calls": 24,
+      "overrides": 15,
+      "invalid": 0
+    },
+    {
+      "seed": "QDWGGGXU",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 9.0,
+      "steps": 108,
+      "llm_calls": 10,
+      "overrides": 8,
+      "invalid": 0
+    },
+    {
+      "seed": "U2A94SDO",
+      "won": false,
+      "ante": 1.0,
+      "rounds": 1.0,
+      "steps": 18,
+      "llm_calls": 0,
+      "overrides": 0,
+      "invalid": 0
+    },
+    {
+      "seed": "FAZEJ3U1",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 16.0,
+      "steps": 263,
+      "llm_calls": 20,
+      "overrides": 16,
+      "invalid": 0
+    },
+    {
+      "seed": "DGI24X6P",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 23.0,
+      "steps": 344,
+      "llm_calls": 41,
+      "overrides": 33,
+      "invalid": 0
+    },
+    {
+      "seed": "AJKDVV84",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 157,
+      "llm_calls": 9,
+      "overrides": 6,
+      "invalid": 0
+    },
+    {
+      "seed": "RP3G89H2",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 152,
+      "llm_calls": 11,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "6GL7LW9H",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 12.0,
+      "steps": 120,
+      "llm_calls": 7,
+      "overrides": 6,
+      "invalid": 0
+    },
+    {
+      "seed": "SX9TI4LB",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 19.0,
+      "steps": 235,
+      "llm_calls": 12,
+      "overrides": 9,
+      "invalid": 0
+    },
+    {
+      "seed": "BMLB5BX9",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 182,
+      "llm_calls": 20,
+      "overrides": 14,
+      "invalid": 0
+    },
+    {
+      "seed": "ZL8A1HVC",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 27.0,
+      "steps": 358,
+      "llm_calls": 33,
+      "overrides": 22,
+      "invalid": 0
+    },
+    {
+      "seed": "3VVSBMB6",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 30.0,
+      "steps": 347,
+      "llm_calls": 37,
+      "overrides": 27,
+      "invalid": 0
+    },
+    {
+      "seed": "7BIAQV6Q",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 23.0,
+      "steps": 306,
+      "llm_calls": 21,
+      "overrides": 16,
+      "invalid": 0
+    },
+    {
+      "seed": "9FM7WD12",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 241,
+      "llm_calls": 16,
+      "overrides": 13,
+      "invalid": 0
+    },
+    {
+      "seed": "4JD1DJLU",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 20.0,
+      "steps": 283,
+      "llm_calls": 33,
+      "overrides": 28,
+      "invalid": 0
+    },
+    {
+      "seed": "YGE33VR4",
+      "won": false,
+      "ante": 3.0,
+      "rounds": 7.0,
+      "steps": 72,
+      "llm_calls": 3,
+      "overrides": 2,
+      "invalid": 0
+    },
+    {
+      "seed": "YIUOR6YE",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 148,
+      "llm_calls": 7,
+      "overrides": 4,
+      "invalid": 0
+    },
+    {
+      "seed": "385YURAW",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 19.0,
+      "steps": 254,
+      "llm_calls": 28,
+      "overrides": 23,
+      "invalid": 0
+    },
+    {
+      "seed": "NMU131EX",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 186,
+      "llm_calls": 22,
+      "overrides": 16,
+      "invalid": 0
+    },
+    {
+      "seed": "FQLAUS7J",
+      "won": false,
+      "ante": 1.0,
+      "rounds": 2.0,
+      "steps": 40,
+      "llm_calls": 0,
+      "overrides": 0,
+      "invalid": 0
+    },
+    {
+      "seed": "O1JU492Z",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 20.0,
+      "steps": 308,
+      "llm_calls": 25,
+      "overrides": 21,
+      "invalid": 0
+    },
+    {
+      "seed": "PT9XVK7Z",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 17.0,
+      "steps": 181,
+      "llm_calls": 14,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "PFAXWBN7",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 311,
+      "llm_calls": 34,
+      "overrides": 22,
+      "invalid": 0
+    },
+    {
+      "seed": "3RMAPT1Q",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 19.0,
+      "steps": 217,
+      "llm_calls": 13,
+      "overrides": 9,
+      "invalid": 0
+    },
+    {
+      "seed": "NBP7JPZB",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 147,
+      "llm_calls": 14,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "XXNW1QZJ",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 23.0,
+      "steps": 305,
+      "llm_calls": 23,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "HUY2OPVU",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 10.0,
+      "steps": 119,
+      "llm_calls": 8,
+      "overrides": 7,
+      "invalid": 0
+    },
+    {
+      "seed": "BG2HQ7XQ",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 130,
+      "llm_calls": 3,
+      "overrides": 3,
+      "invalid": 0
+    },
+    {
+      "seed": "PU8XE9UK",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 23.0,
+      "steps": 355,
+      "llm_calls": 33,
+      "overrides": 30,
+      "invalid": 0
+    },
+    {
+      "seed": "51GVB4G2",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 12.0,
+      "steps": 161,
+      "llm_calls": 10,
+      "overrides": 8,
+      "invalid": 0
+    },
+    {
+      "seed": "BKUQAMON",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 16.0,
+      "steps": 222,
+      "llm_calls": 20,
+      "overrides": 14,
+      "invalid": 0
+    },
+    {
+      "seed": "DHT3N4EG",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 26.0,
+      "steps": 339,
+      "llm_calls": 21,
+      "overrides": 18,
+      "invalid": 0
+    },
+    {
+      "seed": "73OOHO59",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 16.0,
+      "steps": 241,
+      "llm_calls": 23,
+      "overrides": 19,
+      "invalid": 0
+    },
+    {
+      "seed": "YID9PN6B",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 17.0,
+      "steps": 213,
+      "llm_calls": 22,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "GOJRFG9I",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 191,
+      "llm_calls": 15,
+      "overrides": 12,
+      "invalid": 0
+    },
+    {
+      "seed": "FTXXX7QS",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 22.0,
+      "steps": 254,
+      "llm_calls": 19,
+      "overrides": 18,
+      "invalid": 0
+    },
+    {
+      "seed": "8UJEQ4UZ",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 216,
+      "llm_calls": 28,
+      "overrides": 21,
+      "invalid": 0
+    },
+    {
+      "seed": "DWVMO7W8",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 26.0,
+      "steps": 374,
+      "llm_calls": 25,
+      "overrides": 23,
+      "invalid": 0
+    },
+    {
+      "seed": "TKOHKTDU",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 297,
+      "llm_calls": 17,
+      "overrides": 14,
+      "invalid": 0
+    },
+    {
+      "seed": "9TQXCBG5",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 189,
+      "llm_calls": 12,
+      "overrides": 9,
+      "invalid": 0
+    },
+    {
+      "seed": "M3GENNM6",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 20.0,
+      "steps": 235,
+      "llm_calls": 29,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "ZZPEQ1QP",
+      "won": false,
+      "ante": 1.0,
+      "rounds": 2.0,
+      "steps": 38,
+      "llm_calls": 0,
+      "overrides": 0,
+      "invalid": 0
+    },
+    {
+      "seed": "GDKDVLWL",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 13.0,
+      "steps": 146,
+      "llm_calls": 14,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "U7ZCKW6Z",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 19.0,
+      "steps": 211,
+      "llm_calls": 17,
+      "overrides": 15,
+      "invalid": 0
+    },
+    {
+      "seed": "4EE3MZNF",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 19.0,
+      "steps": 253,
+      "llm_calls": 23,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "1VCDD6F8",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 17.0,
+      "steps": 250,
+      "llm_calls": 22,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "HF5S5UZU",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 14.0,
+      "steps": 155,
+      "llm_calls": 15,
+      "overrides": 11,
+      "invalid": 0
+    },
+    {
+      "seed": "AGHZ9B4T",
+      "won": false,
+      "ante": 3.0,
+      "rounds": 8.0,
+      "steps": 87,
+      "llm_calls": 6,
+      "overrides": 5,
+      "invalid": 0
+    },
+    {
+      "seed": "7UQEQCMF",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 22.0,
+      "steps": 272,
+      "llm_calls": 27,
+      "overrides": 21,
+      "invalid": 0
+    },
+    {
+      "seed": "3TGQNVC1",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 19.0,
+      "steps": 296,
+      "llm_calls": 17,
+      "overrides": 15,
+      "invalid": 0
+    },
+    {
+      "seed": "12XUNAII",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 148,
+      "llm_calls": 16,
+      "overrides": 12,
+      "invalid": 0
+    },
+    {
+      "seed": "GA79832A",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 17.0,
+      "steps": 235,
+      "llm_calls": 14,
+      "overrides": 10,
+      "invalid": 0
+    },
+    {
+      "seed": "5CZABHBG",
+      "won": false,
+      "ante": 2.0,
+      "rounds": 5.0,
+      "steps": 56,
+      "llm_calls": 3,
+      "overrides": 2,
+      "invalid": 0
+    },
+    {
+      "seed": "8KHLTPVQ",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 17.0,
+      "steps": 203,
+      "llm_calls": 19,
+      "overrides": 14,
+      "invalid": 0
+    },
+    {
+      "seed": "ES46D6MN",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 12.0,
+      "steps": 150,
+      "llm_calls": 7,
+      "overrides": 5,
+      "invalid": 0
+    },
+    {
+      "seed": "TQGMV27K",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 292,
+      "llm_calls": 26,
+      "overrides": 20,
+      "invalid": 0
+    },
+    {
+      "seed": "KU8W39YA",
+      "won": false,
+      "ante": 2.0,
+      "rounds": 4.0,
+      "steps": 51,
+      "llm_calls": 1,
+      "overrides": 1,
+      "invalid": 0
+    },
+    {
+      "seed": "OVNHZ8TF",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 195,
+      "llm_calls": 18,
+      "overrides": 11,
+      "invalid": 0
+    },
+    {
+      "seed": "I3UR2928",
+      "won": false,
+      "ante": 2.0,
+      "rounds": 5.0,
+      "steps": 74,
+      "llm_calls": 4,
+      "overrides": 3,
+      "invalid": 0
+    },
+    {
+      "seed": "VQJAI6FM",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 11.0,
+      "steps": 131,
+      "llm_calls": 12,
+      "overrides": 8,
+      "invalid": 0
+    },
+    {
+      "seed": "59P95GMO",
+      "won": false,
+      "ante": 3.0,
+      "rounds": 8.0,
+      "steps": 101,
+      "llm_calls": 6,
+      "overrides": 6,
+      "invalid": 0
+    },
+    {
+      "seed": "PVQ4G1VL",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 156,
+      "llm_calls": 7,
+      "overrides": 6,
+      "invalid": 0
+    },
+    {
+      "seed": "DZPE3F9L",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 22.0,
+      "steps": 244,
+      "llm_calls": 23,
+      "overrides": 19,
+      "invalid": 0
+    },
+    {
+      "seed": "M1OITSOD",
+      "won": false,
+      "ante": 4.0,
+      "rounds": 10.0,
+      "steps": 113,
+      "llm_calls": 3,
+      "overrides": 3,
+      "invalid": 0
+    },
+    {
+      "seed": "Y4U63AKP",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 27.0,
+      "steps": 366,
+      "llm_calls": 41,
+      "overrides": 34,
+      "invalid": 0
+    },
+    {
+      "seed": "VNTCX5HI",
+      "won": false,
+      "ante": 7.0,
+      "rounds": 19.0,
+      "steps": 271,
+      "llm_calls": 19,
+      "overrides": 16,
+      "invalid": 0
+    },
+    {
+      "seed": "BT3RNXUH",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 17.0,
+      "steps": 223,
+      "llm_calls": 27,
+      "overrides": 23,
+      "invalid": 0
+    },
+    {
+      "seed": "STH9YAYW",
+      "won": false,
+      "ante": 8.0,
+      "rounds": 23.0,
+      "steps": 446,
+      "llm_calls": 21,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "Q3OURC55",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 14.0,
+      "steps": 212,
+      "llm_calls": 18,
+      "overrides": 17,
+      "invalid": 0
+    },
+    {
+      "seed": "JNTEDC8W",
+      "won": false,
+      "ante": 5.0,
+      "rounds": 13.0,
+      "steps": 183,
+      "llm_calls": 13,
+      "overrides": 12,
+      "invalid": 0
+    },
+    {
+      "seed": "KSQS662T",
+      "won": true,
+      "ante": 9.0,
+      "rounds": 24.0,
+      "steps": 274,
+      "llm_calls": 23,
+      "overrides": 16,
+      "invalid": 0
+    },
+    {
+      "seed": "KW62SDT9",
+      "won": false,
+      "ante": 6.0,
+      "rounds": 19.0,
+      "steps": 238,
+      "llm_calls": 21,
+      "overrides": 16,
+      "invalid": 0
+    }
+  ],
+  "override_examples": [
+    {
+      "seed": "M8AS9OZ8",
+      "step": 92,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=37.9%)",
+      "prnt_label": "A. Reroll Shop ($7) (PRNT p=58.8%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($7) (PRNT p=58.8%)",
+        "B. Next Round (PRNT p=37.9%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 98,
+      "phase": "shop",
+      "chosen_label": "B. Open Celestial Pack ($4) (PRNT p=46.6%)",
+      "prnt_label": "A. Open Mega Spectral Pack ($8) (PRNT p=53.4%)",
+      "candidate_labels": [
+        "A. Open Mega Spectral Pack ($8) (PRNT p=53.4%)",
+        "B. Open Celestial Pack ($4) (PRNT p=46.6%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 105,
+      "phase": "shop",
+      "chosen_label": "B. Buy & Use Pluto ($3) (PRNT p=33.2%)",
+      "prnt_label": "A. Reroll Shop ($5) (PRNT p=66.7%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($5) (PRNT p=66.7%)",
+        "B. Buy & Use Pluto ($3) (PRNT p=33.2%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 109,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=42.5%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=56.8%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=56.8%)",
+        "B. Next Round (PRNT p=42.5%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 123,
+      "phase": "shop",
+      "chosen_label": "C. Sell Fortune Teller (+$3) (PRNT p=21.6%)",
+      "prnt_label": "A. Reroll Shop ($8) (PRNT p=33.9%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($8) (PRNT p=33.9%)",
+        "B. Next Round (PRNT p=27.2%)",
+        "C. Sell Fortune Teller (+$3) (PRNT p=21.6%)",
+        "D. Swap Joker 1 ↔ 2 (Fortune Teller ↔ Gros Michel) (PRNT p=15.7%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 125,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($8) (PRNT p=36.5%)",
+      "prnt_label": "A. Next Round (PRNT p=63.4%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=63.4%)",
+        "B. Reroll Shop ($8) (PRNT p=36.5%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 135,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=33.8%)",
+      "prnt_label": "A. Next Round (PRNT p=66.2%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=66.2%)",
+        "B. Reroll Shop ($5) (PRNT p=33.8%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 147,
+      "phase": "shop",
+      "chosen_label": "B. Buy The Hierophant ($3) (PRNT p=18.1%)",
+      "prnt_label": "A. Open Celestial Pack ($4) (PRNT p=81.9%)",
+      "candidate_labels": [
+        "A. Open Celestial Pack ($4) (PRNT p=81.9%)",
+        "B. Buy The Hierophant ($3) (PRNT p=18.1%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 150,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=16.0%)",
+      "prnt_label": "A. Next Round (PRNT p=83.9%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=83.9%)",
+        "B. Reroll Shop ($5) (PRNT p=16.0%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 162,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=27.3%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=72.7%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=72.7%)",
+        "B. Next Round (PRNT p=27.3%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 183,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=19.4%)",
+      "prnt_label": "A. Reroll Shop ($8) (PRNT p=80.5%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($8) (PRNT p=80.5%)",
+        "B. Next Round (PRNT p=19.4%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 197,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=41.9%)",
+      "prnt_label": "A. Open Spectral Pack ($4) (PRNT p=58.1%)",
+      "candidate_labels": [
+        "A. Open Spectral Pack ($4) (PRNT p=58.1%)",
+        "B. Reroll Shop ($5) (PRNT p=41.9%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 198,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($6) (PRNT p=45.7%)",
+      "prnt_label": "A. Open Spectral Pack ($4) (PRNT p=54.3%)",
+      "candidate_labels": [
+        "A. Open Spectral Pack ($4) (PRNT p=54.3%)",
+        "B. Reroll Shop ($6) (PRNT p=45.7%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 199,
+      "phase": "shop",
+      "chosen_label": "C. Buy The Hierophant ($3) (PRNT p=16.2%)",
+      "prnt_label": "A. Open Spectral Pack ($4) (PRNT p=52.6%)",
+      "candidate_labels": [
+        "A. Open Spectral Pack ($4) (PRNT p=52.6%)",
+        "B. Reroll Shop ($7) (PRNT p=31.1%)",
+        "C. Buy The Hierophant ($3) (PRNT p=16.2%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 200,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($7) (PRNT p=28.9%)",
+      "prnt_label": "A. Open Spectral Pack ($4) (PRNT p=71.1%)",
+      "candidate_labels": [
+        "A. Open Spectral Pack ($4) (PRNT p=71.1%)",
+        "B. Reroll Shop ($7) (PRNT p=28.9%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 201,
+      "phase": "shop",
+      "chosen_label": "C. Buy Cartomancer ($6) (PRNT p=21.0%)",
+      "prnt_label": "A. Open Spectral Pack ($4) (PRNT p=50.6%)",
+      "candidate_labels": [
+        "A. Open Spectral Pack ($4) (PRNT p=50.6%)",
+        "B. Reroll Shop ($8) (PRNT p=28.4%)",
+        "C. Buy Cartomancer ($6) (PRNT p=21.0%)"
+      ]
+    },
+    {
+      "seed": "M8AS9OZ8",
+      "step": 202,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($8) (PRNT p=20.6%)",
+      "prnt_label": "A. Open Spectral Pack ($4) (PRNT p=79.4%)",
+      "candidate_labels": [
+        "A. Open Spectral Pack ($4) (PRNT p=79.4%)",
+        "B. Reroll Shop ($8) (PRNT p=20.6%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 13,
+      "phase": "shop",
+      "chosen_label": "B. Buy Swashbuckler ($4) (PRNT p=15.8%)",
+      "prnt_label": "A. Sell Greedy Joker (+$2) (PRNT p=84.2%)",
+      "candidate_labels": [
+        "A. Sell Greedy Joker (+$2) (PRNT p=84.2%)",
+        "B. Buy Swashbuckler ($4) (PRNT p=15.8%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 54,
+      "phase": "shop",
+      "chosen_label": "B. Sell Egg (+$17) (PRNT p=27.2%)",
+      "prnt_label": "A. Next Round (PRNT p=72.7%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=72.7%)",
+        "B. Sell Egg (+$17) (PRNT p=27.2%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 66,
+      "phase": "shop",
+      "chosen_label": "B. Open Mega Celestial Pack ($8) (PRNT p=38.5%)",
+      "prnt_label": "A. Buy Fibonacci ($8) (PRNT p=39.9%)",
+      "candidate_labels": [
+        "A. Buy Fibonacci ($8) (PRNT p=39.9%)",
+        "B. Open Mega Celestial Pack ($8) (PRNT p=38.5%)",
+        "C. Reroll Shop ($5) (PRNT p=20.8%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 69,
+      "phase": "shop",
+      "chosen_label": "B. Buy Cloud 9 ($1) (PRNT p=22.2%)",
+      "prnt_label": "A. Buy Fibonacci ($8) (PRNT p=75.1%)",
+      "candidate_labels": [
+        "A. Buy Fibonacci ($8) (PRNT p=75.1%)",
+        "B. Buy Cloud 9 ($1) (PRNT p=22.2%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 84,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 3 ↔ 4 (Fibonacci ↔ Sly Joker) (PRNT p=30.5%)",
+      "prnt_label": "A. Next Round (PRNT p=67.3%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=67.3%)",
+        "B. Swap Joker 3 ↔ 4 (Fibonacci ↔ Sly Joker) (PRNT p=30.5%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 90,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($6) (PRNT p=28.6%)",
+      "prnt_label": "A. Sell Walkie Talkie (+$2) (PRNT p=54.0%)",
+      "candidate_labels": [
+        "A. Sell Walkie Talkie (+$2) (PRNT p=54.0%)",
+        "B. Reroll Shop ($6) (PRNT p=28.6%)",
+        "C. Next Round (PRNT p=17.3%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 91,
+      "phase": "shop",
+      "chosen_label": "B. Sell Walkie Talkie (+$2) (PRNT p=21.7%)",
+      "prnt_label": "A. Buy Judgement ($3) (PRNT p=78.3%)",
+      "candidate_labels": [
+        "A. Buy Judgement ($3) (PRNT p=78.3%)",
+        "B. Sell Walkie Talkie (+$2) (PRNT p=21.7%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 93,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=17.0%)",
+      "prnt_label": "A. Sell Popcorn (+$2) (PRNT p=82.8%)",
+      "candidate_labels": [
+        "A. Sell Popcorn (+$2) (PRNT p=82.8%)",
+        "B. Next Round (PRNT p=17.0%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 112,
+      "phase": "shop",
+      "chosen_label": "B. Open Celestial Pack ($4) (PRNT p=49.0%)",
+      "prnt_label": "A. Buy Banner ($5) (PRNT p=50.8%)",
+      "candidate_labels": [
+        "A. Buy Banner ($5) (PRNT p=50.8%)",
+        "B. Open Celestial Pack ($4) (PRNT p=49.0%)"
+      ]
+    },
+    {
+      "seed": "HP4BC8ID",
+      "step": 115,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=19.9%)",
+      "prnt_label": "A. Reroll Shop ($5) (PRNT p=78.2%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($5) (PRNT p=78.2%)",
+        "B. Next Round (PRNT p=19.9%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 6,
+      "phase": "shop",
+      "chosen_label": "B. Sell Luchador (+$2) (PRNT p=17.5%)",
+      "prnt_label": "A. Next Round (PRNT p=82.5%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=82.5%)",
+        "B. Sell Luchador (+$2) (PRNT p=17.5%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 24,
+      "phase": "shop",
+      "chosen_label": "B. Sell 8 Ball (+$2) (PRNT p=43.6%)",
+      "prnt_label": "A. Next Round (PRNT p=55.9%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=55.9%)",
+        "B. Sell 8 Ball (+$2) (PRNT p=43.6%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 44,
+      "phase": "shop",
+      "chosen_label": "B. Open Jumbo Celestial Pack ($6) (PRNT p=28.4%)",
+      "prnt_label": "A. Next Round (PRNT p=61.0%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=61.0%)",
+        "B. Open Jumbo Celestial Pack ($6) (PRNT p=28.4%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 56,
+      "phase": "shop",
+      "chosen_label": "B. Sell Seltzer (+$3) (PRNT p=22.2%)",
+      "prnt_label": "A. Buy Blue Joker ($5) (PRNT p=77.8%)",
+      "candidate_labels": [
+        "A. Buy Blue Joker ($5) (PRNT p=77.8%)",
+        "B. Sell Seltzer (+$3) (PRNT p=22.2%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 70,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($7) (PRNT p=23.5%)",
+      "prnt_label": "A. Next Round (PRNT p=76.2%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=76.2%)",
+        "B. Reroll Shop ($7) (PRNT p=23.5%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 82,
+      "phase": "shop",
+      "chosen_label": "B. Buy Popcorn ($5) (PRNT p=31.6%)",
+      "prnt_label": "A. Open Arcana Pack ($4) (PRNT p=45.2%)",
+      "candidate_labels": [
+        "A. Open Arcana Pack ($4) (PRNT p=45.2%)",
+        "B. Buy Popcorn ($5) (PRNT p=31.6%)",
+        "C. Sell Smiley Face (+$2) (PRNT p=23.2%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 111,
+      "phase": "shop",
+      "chosen_label": "C. Reroll Shop ($5) (PRNT p=26.1%)",
+      "prnt_label": "A. Next Round (PRNT p=37.5%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=37.5%)",
+        "B. Sell Riff-raff (+$3) (PRNT p=28.6%)",
+        "C. Reroll Shop ($5) (PRNT p=26.1%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 120,
+      "phase": "shop",
+      "chosen_label": "B. Open Mega Arcana Pack ($8) (PRNT p=26.1%)",
+      "prnt_label": "A. Open Arcana Pack ($4) (PRNT p=73.8%)",
+      "candidate_labels": [
+        "A. Open Arcana Pack ($4) (PRNT p=73.8%)",
+        "B. Open Mega Arcana Pack ($8) (PRNT p=26.1%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 131,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=23.3%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=76.7%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=76.7%)",
+        "B. Next Round (PRNT p=23.3%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 141,
+      "phase": "shop",
+      "chosen_label": "B. Sell Popcorn (+$2) (PRNT p=18.5%)",
+      "prnt_label": "A. Reroll Shop ($5) (PRNT p=81.4%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($5) (PRNT p=81.4%)",
+        "B. Sell Popcorn (+$2) (PRNT p=18.5%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 147,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($8) (PRNT p=40.0%)",
+      "prnt_label": "A. Next Round (PRNT p=59.8%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=59.8%)",
+        "B. Reroll Shop ($8) (PRNT p=40.0%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 162,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=16.2%)",
+      "prnt_label": "A. Reroll Shop ($5) (PRNT p=83.7%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($5) (PRNT p=83.7%)",
+        "B. Next Round (PRNT p=16.2%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 231,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 3 ↔ 4 (Mime ↔ Burglar) (PRNT p=29.7%)",
+      "prnt_label": "A. Sell Blue Joker (+$2) (PRNT p=38.6%)",
+      "candidate_labels": [
+        "A. Sell Blue Joker (+$2) (PRNT p=38.6%)",
+        "B. Swap Joker 3 ↔ 4 (Mime ↔ Burglar) (PRNT p=29.7%)",
+        "C. Next Round (PRNT p=23.1%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 232,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 2 ↔ 3 (Blue Joker ↔ Burglar) (PRNT p=28.4%)",
+      "prnt_label": "A. Sell Blue Joker (+$2) (PRNT p=49.2%)",
+      "candidate_labels": [
+        "A. Sell Blue Joker (+$2) (PRNT p=49.2%)",
+        "B. Swap Joker 2 ↔ 3 (Blue Joker ↔ Burglar) (PRNT p=28.4%)",
+        "C. Next Round (PRNT p=22.1%)"
+      ]
+    },
+    {
+      "seed": "HNLVN9A7",
+      "step": 233,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 3 ↔ 4 (Blue Joker ↔ Mime) (PRNT p=24.3%)",
+      "prnt_label": "A. Next Round (PRNT p=54.5%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=54.5%)",
+        "B. Swap Joker 3 ↔ 4 (Blue Joker ↔ Mime) (PRNT p=24.3%)",
+        "C. Sell Blue Joker (+$2) (PRNT p=20.6%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 5,
+      "phase": "shop",
+      "chosen_label": "B. Buy Delayed Gratification ($4) (PRNT p=22.5%)",
+      "prnt_label": "A. Buy Misprint ($4) (PRNT p=76.6%)",
+      "candidate_labels": [
+        "A. Buy Misprint ($4) (PRNT p=76.6%)",
+        "B. Buy Delayed Gratification ($4) (PRNT p=22.5%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 42,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=18.1%)",
+      "prnt_label": "A. Next Round (PRNT p=52.7%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=52.7%)",
+        "B. Reroll Shop ($5) (PRNT p=18.1%)",
+        "C. Swap Joker 1 ↔ 2 (Delayed Gratification ↔ Misprint) (PRNT p=15.4%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 70,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=24.2%)",
+      "prnt_label": "A. Reroll Shop ($5) (PRNT p=75.6%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($5) (PRNT p=75.6%)",
+        "B. Next Round (PRNT p=24.2%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 84,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=20.6%)",
+      "prnt_label": "A. Reroll Shop ($7) (PRNT p=69.6%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($7) (PRNT p=69.6%)",
+        "B. Next Round (PRNT p=20.6%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 98,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=45.5%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=50.9%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=50.9%)",
+        "B. Next Round (PRNT p=45.5%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 111,
+      "phase": "shop",
+      "chosen_label": "B. Sell Half Joker (+$2) (PRNT p=22.9%)",
+      "prnt_label": "A. Sell Popcorn (+$2) (PRNT p=72.8%)",
+      "candidate_labels": [
+        "A. Sell Popcorn (+$2) (PRNT p=72.8%)",
+        "B. Sell Half Joker (+$2) (PRNT p=22.9%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 151,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($7) (PRNT p=26.3%)",
+      "prnt_label": "A. Next Round (PRNT p=66.3%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=66.3%)",
+        "B. Reroll Shop ($7) (PRNT p=26.3%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 152,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 1 ↔ 2 (Delayed Gratification ↔ Misprint) (PRNT p=26.7%)",
+      "prnt_label": "A. Next Round (PRNT p=71.5%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=71.5%)",
+        "B. Swap Joker 1 ↔ 2 (Delayed Gratification ↔ Misprint) (PRNT p=26.7%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 170,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($6) (PRNT p=27.2%)",
+      "prnt_label": "A. Swap Joker 4 ↔ 5 (Raised Fist ↔ Baseball Card) (PRNT p=50.7%)",
+      "candidate_labels": [
+        "A. Swap Joker 4 ↔ 5 (Raised Fist ↔ Baseball Card) (PRNT p=50.7%)",
+        "B. Reroll Shop ($6) (PRNT p=27.2%)",
+        "C. Next Round (PRNT p=15.3%)"
+      ]
+    },
+    {
+      "seed": "CMYNV7HU",
+      "step": 172,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=19.6%)",
+      "prnt_label": "A. Reroll Shop ($8) (PRNT p=79.6%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($8) (PRNT p=79.6%)",
+        "B. Next Round (PRNT p=19.6%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 5,
+      "phase": "shop",
+      "chosen_label": "B. Open Buffoon Pack ($4) (PRNT p=49.0%)",
+      "prnt_label": "A. Buy Smiley Face ($4) (PRNT p=50.6%)",
+      "candidate_labels": [
+        "A. Buy Smiley Face ($4) (PRNT p=50.6%)",
+        "B. Open Buffoon Pack ($4) (PRNT p=49.0%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 19,
+      "phase": "shop",
+      "chosen_label": "B. Buy Square Joker ($4) (PRNT p=19.5%)",
+      "prnt_label": "A. Next Round (PRNT p=77.4%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=77.4%)",
+        "B. Buy Square Joker ($4) (PRNT p=19.5%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 38,
+      "phase": "blind_select",
+      "chosen_label": "B. Select Small Blind (PRNT p=26.0%)",
+      "prnt_label": "A. Sell Castle (+$3) (PRNT p=74.0%)",
+      "candidate_labels": [
+        "A. Sell Castle (+$3) (PRNT p=74.0%)",
+        "B. Select Small Blind (PRNT p=26.0%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 45,
+      "phase": "shop",
+      "chosen_label": "B. Open Jumbo Arcana Pack ($6) (PRNT p=31.6%)",
+      "prnt_label": "A. Next Round (PRNT p=68.4%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=68.4%)",
+        "B. Open Jumbo Arcana Pack ($6) (PRNT p=31.6%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 53,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=22.5%)",
+      "prnt_label": "A. Next Round (PRNT p=74.4%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=74.4%)",
+        "B. Reroll Shop ($5) (PRNT p=22.5%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 74,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=38.0%)",
+      "prnt_label": "A. Next Round (PRNT p=61.4%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=61.4%)",
+        "B. Reroll Shop ($5) (PRNT p=38.0%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 87,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 1 ↔ 2 (Square Joker ↔ Flash Card) (PRNT p=24.9%)",
+      "prnt_label": "A. Next Round (PRNT p=70.5%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=70.5%)",
+        "B. Swap Joker 1 ↔ 2 (Square Joker ↔ Flash Card) (PRNT p=24.9%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 93,
+      "phase": "shop",
+      "chosen_label": "B. Open Arcana Pack ($4) (PRNT p=40.1%)",
+      "prnt_label": "A. Redeem Overstock ($10) (PRNT p=59.9%)",
+      "candidate_labels": [
+        "A. Redeem Overstock ($10) (PRNT p=59.9%)",
+        "B. Open Arcana Pack ($4) (PRNT p=40.1%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 101,
+      "phase": "shop",
+      "chosen_label": "B. Open Spectral Pack ($4) (PRNT p=32.0%)",
+      "prnt_label": "A. Open Celestial Pack ($4) (PRNT p=67.9%)",
+      "candidate_labels": [
+        "A. Open Celestial Pack ($4) (PRNT p=67.9%)",
+        "B. Open Spectral Pack ($4) (PRNT p=32.0%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 117,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=29.2%)",
+      "prnt_label": "A. Buy Blackboard ($6) (PRNT p=70.6%)",
+      "candidate_labels": [
+        "A. Buy Blackboard ($6) (PRNT p=70.6%)",
+        "B. Reroll Shop ($5) (PRNT p=29.2%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 122,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=18.6%)",
+      "prnt_label": "A. Reroll Shop ($7) (PRNT p=81.3%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($7) (PRNT p=81.3%)",
+        "B. Next Round (PRNT p=18.6%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 167,
+      "phase": "shop",
+      "chosen_label": "B. Sell Pareidolia (+$2) (PRNT p=38.1%)",
+      "prnt_label": "A. Reroll Shop ($5) (PRNT p=53.7%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($5) (PRNT p=53.7%)",
+        "B. Sell Pareidolia (+$2) (PRNT p=38.1%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 197,
+      "phase": "shop",
+      "chosen_label": "B. Buy & Use Uranus ($3) (PRNT p=34.0%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=53.4%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=53.4%)",
+        "B. Buy & Use Uranus ($3) (PRNT p=34.0%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 198,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=29.3%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=62.4%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=62.4%)",
+        "B. Next Round (PRNT p=29.3%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 204,
+      "phase": "shop",
+      "chosen_label": "B. Open Celestial Pack ($4) (PRNT p=36.4%)",
+      "prnt_label": "A. Open Mega Arcana Pack ($8) (PRNT p=63.5%)",
+      "candidate_labels": [
+        "A. Open Mega Arcana Pack ($8) (PRNT p=63.5%)",
+        "B. Open Celestial Pack ($4) (PRNT p=36.4%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 212,
+      "phase": "shop",
+      "chosen_label": "B. Buy Fortune Teller ($6) (PRNT p=35.4%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=64.5%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=64.5%)",
+        "B. Buy Fortune Teller ($6) (PRNT p=35.4%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 216,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 2 ↔ 3 (Square Joker ↔ Fortune Teller) (PRNT p=24.6%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=68.7%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=68.7%)",
+        "B. Swap Joker 2 ↔ 3 (Square Joker ↔ Fortune Teller) (PRNT p=24.6%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 217,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($6) (PRNT p=17.1%)",
+      "prnt_label": "A. Swap Joker 1 ↔ 2 (Flash Card ↔ Fortune Teller) (PRNT p=79.0%)",
+      "candidate_labels": [
+        "A. Swap Joker 1 ↔ 2 (Flash Card ↔ Fortune Teller) (PRNT p=79.0%)",
+        "B. Reroll Shop ($6) (PRNT p=17.1%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 220,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=25.5%)",
+      "prnt_label": "A. Swap Joker 1 ↔ 2 (Flash Card ↔ Fortune Teller) (PRNT p=70.7%)",
+      "candidate_labels": [
+        "A. Swap Joker 1 ↔ 2 (Flash Card ↔ Fortune Teller) (PRNT p=70.7%)",
+        "B. Next Round (PRNT p=25.5%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 235,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 1 ↔ 2 (Flash Card ↔ Fortune Teller) (PRNT p=31.5%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=38.8%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=38.8%)",
+        "B. Swap Joker 1 ↔ 2 (Flash Card ↔ Fortune Teller) (PRNT p=31.5%)",
+        "C. Buy & Use Uranus ($3) (PRNT p=19.8%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 236,
+      "phase": "shop",
+      "chosen_label": "B. Buy & Use Uranus ($3) (PRNT p=35.1%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=47.9%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=47.9%)",
+        "B. Buy & Use Uranus ($3) (PRNT p=35.1%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 237,
+      "phase": "shop",
+      "chosen_label": "B. Buy & Use Jupiter ($3) (PRNT p=23.8%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=67.4%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=67.4%)",
+        "B. Buy & Use Jupiter ($3) (PRNT p=23.8%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 238,
+      "phase": "shop",
+      "chosen_label": "B. Buy & Use Venus ($3) (PRNT p=26.4%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=65.5%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=65.5%)",
+        "B. Buy & Use Venus ($3) (PRNT p=26.4%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 239,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($6) (PRNT p=43.6%)",
+      "prnt_label": "A. Next Round (PRNT p=56.1%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=56.1%)",
+        "B. Reroll Shop ($6) (PRNT p=43.6%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 265,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=28.4%)",
+      "prnt_label": "A. Next Round (PRNT p=71.6%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=71.6%)",
+        "B. Reroll Shop ($5) (PRNT p=28.4%)"
+      ]
+    },
+    {
+      "seed": "GKKEJTW9",
+      "step": 279,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=29.0%)",
+      "prnt_label": "A. Reroll Shop ($9) (PRNT p=71.0%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($9) (PRNT p=71.0%)",
+        "B. Next Round (PRNT p=29.0%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 68,
+      "phase": "shop",
+      "chosen_label": "B. Open Jumbo Arcana Pack ($6) (PRNT p=49.9%)",
+      "prnt_label": "A. Open Jumbo Arcana Pack ($6) (PRNT p=49.9%)",
+      "candidate_labels": [
+        "A. Open Jumbo Arcana Pack ($6) (PRNT p=49.9%)",
+        "B. Open Jumbo Arcana Pack ($6) (PRNT p=49.9%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 81,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=31.6%)",
+      "prnt_label": "A. Sell Clever Joker (+$2) (PRNT p=68.3%)",
+      "candidate_labels": [
+        "A. Sell Clever Joker (+$2) (PRNT p=68.3%)",
+        "B. Next Round (PRNT p=31.6%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 82,
+      "phase": "blind_select",
+      "chosen_label": "B. Select Small Blind (PRNT p=30.5%)",
+      "prnt_label": "A. Sell Clever Joker (+$2) (PRNT p=69.5%)",
+      "candidate_labels": [
+        "A. Sell Clever Joker (+$2) (PRNT p=69.5%)",
+        "B. Select Small Blind (PRNT p=30.5%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 93,
+      "phase": "shop",
+      "chosen_label": "B. Open Mega Celestial Pack ($8) (PRNT p=16.6%)",
+      "prnt_label": "A. Next Round (PRNT p=76.2%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=76.2%)",
+        "B. Open Mega Celestial Pack ($8) (PRNT p=16.6%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 116,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($6) (PRNT p=45.9%)",
+      "prnt_label": "A. Next Round (PRNT p=53.3%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=53.3%)",
+        "B. Reroll Shop ($6) (PRNT p=45.9%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 124,
+      "phase": "shop",
+      "chosen_label": "B. Open Jumbo Celestial Pack ($6) (PRNT p=17.0%)",
+      "prnt_label": "A. Open Celestial Pack ($4) (PRNT p=72.0%)",
+      "candidate_labels": [
+        "A. Open Celestial Pack ($4) (PRNT p=72.0%)",
+        "B. Open Jumbo Celestial Pack ($6) (PRNT p=17.0%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 130,
+      "phase": "shop",
+      "chosen_label": "B. Sell Mars (+$1) (PRNT p=16.7%)",
+      "prnt_label": "A. Use Mars (PRNT p=82.8%)",
+      "candidate_labels": [
+        "A. Use Mars (PRNT p=82.8%)",
+        "B. Sell Mars (+$1) (PRNT p=16.7%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 145,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=37.1%)",
+      "prnt_label": "A. Reroll Shop ($7) (PRNT p=58.4%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($7) (PRNT p=58.4%)",
+        "B. Next Round (PRNT p=37.1%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 155,
+      "phase": "shop",
+      "chosen_label": "B. Redeem Grabber ($10) (PRNT p=43.4%)",
+      "prnt_label": "A. Open Jumbo Spectral Pack ($6) (PRNT p=56.6%)",
+      "candidate_labels": [
+        "A. Open Jumbo Spectral Pack ($6) (PRNT p=56.6%)",
+        "B. Redeem Grabber ($10) (PRNT p=43.4%)"
+      ]
+    },
+    {
+      "seed": "UMVKLU3N",
+      "step": 160,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($7) (PRNT p=26.0%)",
+      "prnt_label": "A. Next Round (PRNT p=73.6%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=73.6%)",
+        "B. Reroll Shop ($7) (PRNT p=26.0%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 16,
+      "phase": "shop",
+      "chosen_label": "B. Open Jumbo Arcana Pack ($6) (PRNT p=27.0%)",
+      "prnt_label": "A. Open Mega Arcana Pack ($8) (PRNT p=72.8%)",
+      "candidate_labels": [
+        "A. Open Mega Arcana Pack ($8) (PRNT p=72.8%)",
+        "B. Open Jumbo Arcana Pack ($6) (PRNT p=27.0%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 32,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=29.7%)",
+      "prnt_label": "A. Reroll Shop ($5) (PRNT p=70.3%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($5) (PRNT p=70.3%)",
+        "B. Next Round (PRNT p=29.7%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 39,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=30.2%)",
+      "prnt_label": "A. Next Round (PRNT p=68.5%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=68.5%)",
+        "B. Reroll Shop ($5) (PRNT p=30.2%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 70,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=15.6%)",
+      "prnt_label": "A. Reroll Shop ($6) (PRNT p=84.4%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($6) (PRNT p=84.4%)",
+        "B. Next Round (PRNT p=15.6%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 78,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($5) (PRNT p=33.3%)",
+      "prnt_label": "A. Buy Sly Joker ($3) (PRNT p=66.0%)",
+      "candidate_labels": [
+        "A. Buy Sly Joker ($3) (PRNT p=66.0%)",
+        "B. Reroll Shop ($5) (PRNT p=33.3%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 80,
+      "phase": "shop",
+      "chosen_label": "B. Buy Walkie Talkie ($4) (PRNT p=40.7%)",
+      "prnt_label": "A. Reroll Shop ($7) (PRNT p=40.9%)",
+      "candidate_labels": [
+        "A. Reroll Shop ($7) (PRNT p=40.9%)",
+        "B. Buy Walkie Talkie ($4) (PRNT p=40.7%)",
+        "C. Next Round (PRNT p=18.4%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 93,
+      "phase": "shop",
+      "chosen_label": "B. Next Round (PRNT p=32.9%)",
+      "prnt_label": "A. Sell Walkie Talkie (+$2) (PRNT p=35.6%)",
+      "candidate_labels": [
+        "A. Sell Walkie Talkie (+$2) (PRNT p=35.6%)",
+        "B. Next Round (PRNT p=32.9%)",
+        "C. Reroll Shop ($5) (PRNT p=25.8%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 112,
+      "phase": "shop",
+      "chosen_label": "B. Buy Blue Joker ($5) (PRNT p=44.3%)",
+      "prnt_label": "A. Open Celestial Pack ($4) (PRNT p=55.7%)",
+      "candidate_labels": [
+        "A. Open Celestial Pack ($4) (PRNT p=55.7%)",
+        "B. Buy Blue Joker ($5) (PRNT p=44.3%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 116,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 4 ↔ 5 (The Duo ↔ Blue Joker) (PRNT p=28.7%)",
+      "prnt_label": "A. Next Round (PRNT p=69.8%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=69.8%)",
+        "B. Swap Joker 4 ↔ 5 (The Duo ↔ Blue Joker) (PRNT p=28.7%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 170,
+      "phase": "shop",
+      "chosen_label": "B. Open Jumbo Arcana Pack ($6) (PRNT p=37.3%)",
+      "prnt_label": "A. Open Spectral Pack ($4) (PRNT p=62.7%)",
+      "candidate_labels": [
+        "A. Open Spectral Pack ($4) (PRNT p=62.7%)",
+        "B. Open Jumbo Arcana Pack ($6) (PRNT p=37.3%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 178,
+      "phase": "shop",
+      "chosen_label": "B. Reroll Shop ($8) (PRNT p=47.4%)",
+      "prnt_label": "A. Next Round (PRNT p=50.3%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=50.3%)",
+        "B. Reroll Shop ($8) (PRNT p=47.4%)"
+      ]
+    },
+    {
+      "seed": "AZMBBVET",
+      "step": 179,
+      "phase": "shop",
+      "chosen_label": "B. Swap Joker 5 ↔ 6 (The Duo ↔ Faceless Joker) (PRNT p=19.0%)",
+      "prnt_label": "A. Next Round (PRNT p=79.5%)",
+      "candidate_labels": [
+        "A. Next Round (PRNT p=79.5%)",
+        "B. Swap Joker 5 ↔ 6 (The Duo ↔ Faceless Joker) (PRNT p=19.0%)"
+      ]
+    }
+  ]
+}

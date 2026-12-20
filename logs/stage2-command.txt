@@ -1,0 +1,3 @@
+﻿# 2026-12-19T17:03:52.2021438+08:00
+E:\model\PRNT\.venv\Scripts\python.exe -u -m prnt.train --run-dir "E:\model\PRNT\runs\stage2" --resume "E:\model\PRNT\runs\stage1\best.pt" --backs all --stakes all --total-steps 34500000 --num-envs 512 --num-threads 16 --rollout-steps 128 --ppo-epochs 1 --minibatch-size 4096 --microbatch-size 1024 --d-model 256 --n-layers 4 --lr-muon 5e-4 --lr-adam 2.5e-4 --ent-tac 0.002 --ent-mac 0.002
+# from README stage 2; --compile omitted (no Windows Triton)

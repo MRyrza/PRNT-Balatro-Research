@@ -1,0 +1,571 @@
+{
+  "checkpoint": "E:\\model\\PRNT\\runs\\stage3\\latest.pt",
+  "weights": "model",
+  "back": "b_blue",
+  "stake": 8,
+  "n_games": 50,
+  "wins": 5,
+  "mean_steps": 185.48,
+  "acquired_games": {
+    "j_misprint": 17,
+    "j_green_joker": 17,
+    "j_half": 16,
+    "j_supernova": 16,
+    "j_abstract": 15,
+    "j_popcorn": 15,
+    "j_ice_cream": 14,
+    "j_blue_joker": 14,
+    "j_gros_michel": 13,
+    "j_ramen": 13,
+    "j_jolly": 13,
+    "j_shoot_the_moon": 12,
+    "j_raised_fist": 12,
+    "j_sly": 12,
+    "j_blackboard": 11,
+    "j_swashbuckler": 10,
+    "j_square": 9,
+    "j_mystic_summit": 8,
+    "j_golden": 8,
+    "j_smiley": 8,
+    "j_odd_todd": 8,
+    "j_walkie_talkie": 8,
+    "j_stuntman": 8,
+    "j_delayed_grat": 8,
+    "j_riff_raff": 7,
+    "j_hanging_chad": 7,
+    "j_card_sharp": 7,
+    "j_burglar": 7,
+    "j_mr_bones": 6,
+    "j_constellation": 6,
+    "j_wrathful_joker": 6,
+    "j_photograph": 6,
+    "j_business": 6,
+    "j_banner": 6,
+    "j_splash": 6,
+    "j_gluttenous_joker": 5,
+    "j_superposition": 5,
+    "j_scary_face": 5,
+    "j_reserved_parking": 4,
+    "j_joker": 4,
+    "j_scholar": 4,
+    "j_ride_the_bus": 4,
+    "j_duo": 4,
+    "j_acrobat": 4,
+    "j_credit_card": 4,
+    "j_clever": 4,
+    "j_seeing_double": 4,
+    "j_space": 4,
+    "j_egg": 3,
+    "j_runner": 3,
+    "j_mad": 3,
+    "j_fibonacci": 3,
+    "j_rocket": 3,
+    "j_8_ball": 3,
+    "j_fortune_teller": 3,
+    "j_hallucination": 3,
+    "j_zany": 2,
+    "j_turtle_bean": 2,
+    "j_cloud_9": 2,
+    "j_trio": 2,
+    "j_pareidolia": 2,
+    "j_drunkard": 2,
+    "j_greedy_joker": 2,
+    "j_cavendish": 2,
+    "j_even_steven": 2,
+    "j_devious": 2,
+    "j_flower_pot": 2,
+    "j_chaos": 2,
+    "j_selzer": 2,
+    "j_trading": 2,
+    "j_gift": 2,
+    "j_flash": 2,
+    "j_mail": 2,
+    "j_lusty_joker": 2,
+    "j_onyx_agate": 2,
+    "j_crazy": 1,
+    "j_hack": 1,
+    "j_red_card": 1,
+    "j_stencil": 1,
+    "j_astronomer": 1,
+    "j_bloodstone": 1,
+    "j_luchador": 1,
+    "j_smeared": 1,
+    "j_invisible": 1,
+    "j_faceless": 1,
+    "j_juggler": 1,
+    "j_lucky_cat": 1,
+    "j_order": 1,
+    "j_satellite": 1,
+    "j_cartomancer": 1,
+    "j_hologram": 1,
+    "j_stone": 1,
+    "j_burnt": 1,
+    "j_bull": 1,
+    "j_wee": 1,
+    "j_troubadour": 1,
+    "j_ancient": 1
+  },
+  "final_owned_games": {
+    "j_green_joker": 16,
+    "j_abstract": 13,
+    "j_blue_joker": 11,
+    "j_ramen": 10,
+    "j_half": 10,
+    "j_supernova": 9,
+    "j_shoot_the_moon": 8,
+    "j_blackboard": 8,
+    "j_sly": 8,
+    "j_smiley": 7,
+    "j_raised_fist": 7,
+    "j_misprint": 7,
+    "j_square": 6,
+    "j_swashbuckler": 6,
+    "j_card_sharp": 6,
+    "j_mystic_summit": 5,
+    "j_stuntman": 5,
+    "j_burglar": 5,
+    "j_constellation": 4,
+    "j_odd_todd": 4,
+    "j_walkie_talkie": 4,
+    "j_duo": 4,
+    "j_hanging_chad": 4,
+    "j_acrobat": 4,
+    "j_seeing_double": 4,
+    "j_egg": 3,
+    "j_popcorn": 3,
+    "j_jolly": 3,
+    "j_credit_card": 3,
+    "j_space": 3,
+    "j_mad": 2,
+    "j_gluttenous_joker": 2,
+    "j_ice_cream": 2,
+    "j_fibonacci": 2,
+    "j_cavendish": 2,
+    "j_golden": 2,
+    "j_rocket": 2,
+    "j_flash": 2,
+    "j_delayed_grat": 2,
+    "j_clever": 2,
+    "j_lusty_joker": 2,
+    "j_ride_the_bus": 2,
+    "j_riff_raff": 1,
+    "j_reserved_parking": 1,
+    "j_turtle_bean": 1,
+    "j_scholar": 1,
+    "j_stencil": 1,
+    "j_trio": 1,
+    "j_pareidolia": 1,
+    "j_smeared": 1,
+    "j_joker": 1,
+    "j_juggler": 1,
+    "j_scary_face": 1,
+    "j_satellite": 1,
+    "j_stone": 1,
+    "j_greedy_joker": 1,
+    "j_photograph": 1,
+    "j_hallucination": 1,
+    "j_onyx_agate": 1,
+    "j_flower_pot": 1,
+    "j_splash": 1,
+    "j_runner": 1
+  },
+  "final_joker_count_hist": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 8,
+    "5": 38,
+    "6": 1
+  },
+  "first_examples": {
+    "j_hack": {
+      "seed": "M8AS9OZ8",
+      "step": 6
+    },
+    "j_mystic_summit": {
+      "seed": "M8AS9OZ8",
+      "step": 22
+    },
+    "j_riff_raff": {
+      "seed": "M8AS9OZ8",
+      "step": 47
+    },
+    "j_abstract": {
+      "seed": "M8AS9OZ8",
+      "step": 49
+    },
+    "j_red_card": {
+      "seed": "M8AS9OZ8",
+      "step": 49
+    },
+    "j_joker": {
+      "seed": "M8AS9OZ8",
+      "step": 57
+    },
+    "j_golden": {
+      "seed": "M8AS9OZ8",
+      "step": 61
+    },
+    "j_runner": {
+      "seed": "M8AS9OZ8",
+      "step": 61
+    },
+    "j_popcorn": {
+      "seed": "M8AS9OZ8",
+      "step": 69
+    },
+    "j_crazy": {
+      "seed": "M8AS9OZ8",
+      "step": 72
+    },
+    "j_gros_michel": {
+      "seed": "M8AS9OZ8",
+      "step": 84
+    },
+    "j_mr_bones": {
+      "seed": "M8AS9OZ8",
+      "step": 109
+    },
+    "j_ramen": {
+      "seed": "M8AS9OZ8",
+      "step": 123
+    },
+    "j_reserved_parking": {
+      "seed": "M8AS9OZ8",
+      "step": 162
+    },
+    "j_egg": {
+      "seed": "M8AS9OZ8",
+      "step": 179
+    },
+    "j_zany": {
+      "seed": "8HLL3P7F",
+      "step": 6
+    },
+    "j_gluttenous_joker": {
+      "seed": "8HLL3P7F",
+      "step": 12
+    },
+    "j_ice_cream": {
+      "seed": "8HLL3P7F",
+      "step": 17
+    },
+    "j_mad": {
+      "seed": "8HLL3P7F",
+      "step": 27
+    },
+    "j_constellation": {
+      "seed": "8HLL3P7F",
+      "step": 43
+    },
+    "j_scholar": {
+      "seed": "8HLL3P7F",
+      "step": 59
+    },
+    "j_shoot_the_moon": {
+      "seed": "FGP4M4O6",
+      "step": 21
+    },
+    "j_cloud_9": {
+      "seed": "FGP4M4O6",
+      "step": 27
+    },
+    "j_blackboard": {
+      "seed": "FGP4M4O6",
+      "step": 49
+    },
+    "j_smiley": {
+      "seed": "FGP4M4O6",
+      "step": 108
+    },
+    "j_turtle_bean": {
+      "seed": "FGP4M4O6",
+      "step": 112
+    },
+    "j_square": {
+      "seed": "UXATV8WD",
+      "step": 14
+    },
+    "j_swashbuckler": {
+      "seed": "UXATV8WD",
+      "step": 22
+    },
+    "j_fibonacci": {
+      "seed": "UXATV8WD",
+      "step": 30
+    },
+    "j_raised_fist": {
+      "seed": "UXATV8WD",
+      "step": 42
+    },
+    "j_odd_todd": {
+      "seed": "UXATV8WD",
+      "step": 102
+    },
+    "j_superposition": {
+      "seed": "AFA42SZ2",
+      "step": 64
+    },
+    "j_stencil": {
+      "seed": "AFA42SZ2",
+      "step": 76
+    },
+    "j_blue_joker": {
+      "seed": "AFA42SZ2",
+      "step": 83
+    },
+    "j_half": {
+      "seed": "AFA42SZ2",
+      "step": 115
+    },
+    "j_trio": {
+      "seed": "NFHJOELR",
+      "step": 15
+    },
+    "j_misprint": {
+      "seed": "S9VVNTFA",
+      "step": 20
+    },
+    "j_8_ball": {
+      "seed": "S9VVNTFA",
+      "step": 46
+    },
+    "j_hanging_chad": {
+      "seed": "S9VVNTFA",
+      "step": 46
+    },
+    "j_rocket": {
+      "seed": "S9VVNTFA",
+      "step": 70
+    },
+    "j_card_sharp": {
+      "seed": "S9VVNTFA",
+      "step": 76
+    },
+    "j_jolly": {
+      "seed": "S9VVNTFA",
+      "step": 130
+    },
+    "j_ride_the_bus": {
+      "seed": "CQ4FEFCU",
+      "step": 43
+    },
+    "j_walkie_talkie": {
+      "seed": "CQ4FEFCU",
+      "step": 58
+    },
+    "j_supernova": {
+      "seed": "CQ4FEFCU",
+      "step": 122
+    },
+    "j_stuntman": {
+      "seed": "GK987XA4",
+      "step": 7
+    },
+    "j_duo": {
+      "seed": "GK987XA4",
+      "step": 56
+    },
+    "j_fortune_teller": {
+      "seed": "CQGCOXWM",
+      "step": 40
+    },
+    "j_astronomer": {
+      "seed": "CQGCOXWM",
+      "step": 71
+    },
+    "j_pareidolia": {
+      "seed": "CQGCOXWM",
+      "step": 75
+    },
+    "j_sly": {
+      "seed": "CQGCOXWM",
+      "step": 89
+    },
+    "j_greedy_joker": {
+      "seed": "HP4BC8ID",
+      "step": 6
+    },
+    "j_drunkard": {
+      "seed": "HP4BC8ID",
+      "step": 32
+    },
+    "j_green_joker": {
+      "seed": "HP4BC8ID",
+      "step": 49
+    },
+    "j_clever": {
+      "seed": "66OAJJ39",
+      "step": 8
+    },
+    "j_bloodstone": {
+      "seed": "66OAJJ39",
+      "step": 44
+    },
+    "j_credit_card": {
+      "seed": "66OAJJ39",
+      "step": 101
+    },
+    "j_cavendish": {
+      "seed": "66OAJJ39",
+      "step": 129
+    },
+    "j_acrobat": {
+      "seed": "66OAJJ39",
+      "step": 173
+    },
+    "j_wrathful_joker": {
+      "seed": "BJQVR8I5",
+      "step": 13
+    },
+    "j_even_steven": {
+      "seed": "BJQVR8I5",
+      "step": 36
+    },
+    "j_delayed_grat": {
+      "seed": "44RZECZK",
+      "step": 15
+    },
+    "j_seeing_double": {
+      "seed": "44RZECZK",
+      "step": 50
+    },
+    "j_devious": {
+      "seed": "G6BF99O3",
+      "step": 5
+    },
+    "j_flower_pot": {
+      "seed": "G6BF99O3",
+      "step": 71
+    },
+    "j_luchador": {
+      "seed": "HNLVN9A7",
+      "step": 6
+    },
+    "j_selzer": {
+      "seed": "HNLVN9A7",
+      "step": 33
+    },
+    "j_chaos": {
+      "seed": "HNLVN9A7",
+      "step": 42
+    },
+    "j_photograph": {
+      "seed": "HNLVN9A7",
+      "step": 42
+    },
+    "j_smeared": {
+      "seed": "HNLVN9A7",
+      "step": 111
+    },
+    "j_faceless": {
+      "seed": "YM2BIBHX",
+      "step": 16
+    },
+    "j_invisible": {
+      "seed": "YM2BIBHX",
+      "step": 87
+    },
+    "j_business": {
+      "seed": "KR465B6B",
+      "step": 37
+    },
+    "j_juggler": {
+      "seed": "KR465B6B",
+      "step": 91
+    },
+    "j_banner": {
+      "seed": "V727RC7K",
+      "step": 67
+    },
+    "j_gift": {
+      "seed": "V727RC7K",
+      "step": 79
+    },
+    "j_trading": {
+      "seed": "V727RC7K",
+      "step": 217
+    },
+    "j_lucky_cat": {
+      "seed": "WA1RWSIN",
+      "step": 130
+    },
+    "j_hallucination": {
+      "seed": "EZ98W3M9",
+      "step": 37
+    },
+    "j_order": {
+      "seed": "EZ98W3M9",
+      "step": 77
+    },
+    "j_satellite": {
+      "seed": "FSRRB3N5",
+      "step": 7
+    },
+    "j_scary_face": {
+      "seed": "FSRRB3N5",
+      "step": 20
+    },
+    "j_burglar": {
+      "seed": "FSRRB3N5",
+      "step": 50
+    },
+    "j_splash": {
+      "seed": "S2ZSGEZX",
+      "step": 142
+    },
+    "j_space": {
+      "seed": "GKKEJTW9",
+      "step": 58
+    },
+    "j_flash": {
+      "seed": "GKKEJTW9",
+      "step": 66
+    },
+    "j_hologram": {
+      "seed": "7S2Z3BQ6",
+      "step": 6
+    },
+    "j_cartomancer": {
+      "seed": "7S2Z3BQ6",
+      "step": 8
+    },
+    "j_stone": {
+      "seed": "7S2Z3BQ6",
+      "step": 89
+    },
+    "j_burnt": {
+      "seed": "UMVKLU3N",
+      "step": 47
+    },
+    "j_bull": {
+      "seed": "FKWYJFTS",
+      "step": 53
+    },
+    "j_mail": {
+      "seed": "IJEYL16Q",
+      "step": 87
+    },
+    "j_lusty_joker": {
+      "seed": "AZMBBVET",
+      "step": 5
+    },
+    "j_onyx_agate": {
+      "seed": "E7KIUUV8",
+      "step": 27
+    },
+    "j_wee": {
+      "seed": "E7KIUUV8",
+      "step": 80
+    },
+    "j_troubadour": {
+      "seed": "PEEUCTFK",
+      "step": 23
+    },
+    "j_ancient": {
+      "seed": "SHWSN6Q3",
+      "step": 179
+    }
+  },
+  "elapsed_sec": 100.02754664421082
+}

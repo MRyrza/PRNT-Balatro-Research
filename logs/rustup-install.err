@@ -1,0 +1,6 @@
+warn: installing msvc toolchain without its prerequisites
+info: profile set to minimal
+info: setting default host tuple to x86_64-pc-windows-msvc
+info: syncing channel updates for stable-x86_64-pc-windows-msvc
+info: latest update on 2026-11-27 for version 1.100.1 (20ddd0171 2026-11-25)
+info: downloading 3 components

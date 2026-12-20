@@ -1,0 +1,3 @@
+﻿# 2026-12-20T09:23:48.8268369+08:00
+E:\model\PRNT\.venv\Scripts\python.exe -u -m prnt.train --run-dir "E:\model\PRNT\runs\blue_gold1" --resume "E:\model\PRNT\runs\stage4\best.pt" --backs b_blue --stakes 8 --total-steps 175000000 --num-envs 512 --num-threads 16 --rollout-steps 128 --ppo-epochs 1 --minibatch-size 4096 --microbatch-size 1024 --d-model 256 --n-layers 4 --lr-muon 1.25e-4 --lr-adam 6.25e-5 --ent-tac 0.0015 --ent-mac 0.0015 --eval-stake 8 --eval-every 20 --eval-seeds 64 --lr-plateau-patience 10 --lr-min-scale 0.25
+# Dedicated Blue Deck / Gold Stake fine-tune from stage4 best.pt; --compile omitted; starts at stage4 final LR (1.25e-4 / 6.25e-5)

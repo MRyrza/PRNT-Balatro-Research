@@ -1,0 +1,13 @@
+{
+    "label":  "直播战绩 · 金注 Gold Stake",
+    "wins":  1,
+    "losses":  46,
+    "aborted":  1,
+    "win_streak":  0,
+    "loss_streak":  23,
+    "note":  "仅直播展示 · 不计入模型评测",
+    "previous_label":  "前批白注",
+    "previous_wins":  3,
+    "previous_losses":  0,
+    "previous_aborted":  1
+}

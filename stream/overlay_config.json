@@ -1,0 +1,8 @@
+{
+  "metrics_path": "E:/model/PRNT/runs/blue_gold1/metrics.jsonl",
+  "stage_label": "Blue Deck × 金注 · 阶段 4 best EMA 直播中",
+  "target_label": "175M",
+  "badge_extra": "· 直播验证",
+  "truth": "训练在模拟器进行 · 画面为官方 Balatro 客户端上批次最佳检查点的实时对局",
+  "footer": "专训500局：16.8% vs 基线16.4%（无显著提升）"
+}

@@ -1,0 +1,37 @@
+{
+  "policy": "model",
+  "checkpoint": {
+    "checkpoint": "E:\\model\\PRNT\\runs\\smoke1\\latest.pt",
+    "weights": "model",
+    "global_step": 512,
+    "update_idx": 1
+  },
+  "split": "TEST-1000",
+  "split_sha256": "6bdf029f4d06e74c57cc6cb361d3e561a28f4cb18ec178b21a3a335a62e5c428",
+  "limit": 4,
+  "back": "b_red",
+  "stake": 1,
+  "n": 4,
+  "wins": 0,
+  "win_rate": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.4898908364545973,
+  "mean_ante": 1.0,
+  "max_ante": 1,
+  "mean_rounds": 0.0,
+  "elapsed_s": 0.38158512115478516,
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "seeds": [
+    "KWNLD91S",
+    "2DR96Q6E",
+    "MZQOEDZE",
+    "KNIUMBAK"
+  ],
+  "outcomes": [
+    false,
+    false,
+    false,
+    false
+  ]
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Balatro AI overlay</title>
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: transparent; }
+  body { font-family: "Microsoft YaHei", "Segoe UI", sans-serif; color: #fff; }
+  .pill { position: absolute; left: 24px; top: 18px; display: flex; align-items: center; gap: 12px;
+          padding: 10px 20px; border-radius: 14px; background: rgba(18, 12, 30, .88);
+          border: 2px solid #ffb84d; font-size: 30px; font-weight: 700; letter-spacing: 1px;
+          box-shadow: 0 6px 24px rgba(0,0,0,.35); }
+  .rec { width: 14px; height: 14px; border-radius: 50%; background: #ff4b4b; box-shadow: 0 0 10px #ff4b4b; }
+  .test { color: #ffcf66; font-size: 22px; font-weight: 600; margin-left: 6px; }
+  .truth { position: absolute; left: 26px; top: 84px; padding: 8px 16px; border-radius: 10px;
+           background: rgba(18, 12, 30, .82); font-size: 21px; font-weight: 600; white-space: nowrap; }
+  .stats { position: absolute; right: 24px; top: 18px; width: 500px; padding: 12px 20px 14px;
+           border-radius: 14px; background: rgba(18, 12, 30, .88); font-size: 23px;
+           font-variant-numeric: tabular-nums; box-shadow: 0 6px 24px rgba(0,0,0,.35); }
+  .line { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 2px 0; }
+  .title { color: #ffcf66; font-size: 22px; font-weight: 700; letter-spacing: .4px; }
+  .k { color: #bdb3d6; font-size: 19px; }
+  .v { font-weight: 700; color: #fff; }
+  .small { color: #d9d2ec; font-size: 18px; font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="pill"><span class="rec"></span>AI 自动操作 · 非真人<span class="test" id="badgeExtra"></span></div>
+  <div class="truth" id="truth">训练在模拟器进行 · 画面为官方 Balatro 客户端上训练中检查点的实时对局</div>
+  <div class="stats">
+    <div class="line"><span class="title" id="stageLabel">自训进行中</span></div>
+    <div class="line"><span class="k">PPO 步数</span><span class="v"><span id="step">—</span><span class="k"> / <span id="target">—</span></span></span></div>
+    <div class="line"><span class="k">训练速度</span><span class="v"><span id="sps">—</span><span class="k"> steps/s</span></span></div>
+    <div class="line"><span class="k">最近一次 DEV 验证</span><span class="v" id="eval">—</span></div>
+    <div class="line"><span class="k" id="recordLabel">直播战绩</span><span class="v" id="recordTotals">—</span></div>
+    <div class="line"><span class="k">当前连胜 / 连败</span><span class="v"><span id="winStreak">0</span><span class="k"> 连胜 · </span><span id="lossStreak">0</span><span class="k"> 连败</span></span></div>
+    <div class="line"><span class="small" id="recordNote">仅直播展示 · 不计入模型评测</span></div>
+    <div class="line"><span class="small" id="footer">训练中的自训检查点 · 非最终成果</span></div>
+  </div>
+<script>
+  const fmtM = n => n == null ? '—' : (n / 1e6).toFixed(2) + 'M';
+  async function tick() {
+    try {
+      const r = await fetch('/data.json?t=' + Date.now(), {cache: 'no-store'});
+      const d = await r.json();
+      document.getElementById('step').textContent = fmtM(d.step);
+      document.getElementById('target').textContent = d.target_label || '—';
+      document.getElementById('sps').textContent = d.sps == null ? '—' : Math.round(d.sps).toLocaleString('en-US');
+      if (d.stage_label) document.getElementById('stageLabel').textContent = d.stage_label;
+      if (d.truth) document.getElementById('truth').textContent = d.truth;
+      if (d.footer) document.getElementById('footer').textContent = d.footer;
+      document.getElementById('badgeExtra').textContent = d.badge_extra || '';
+      document.getElementById('eval').textContent = d.eval_win_rate == null ? '等待下一次验证' : (100 * d.eval_win_rate).toFixed(1) + '% · 平均底注 ' + Number(d.eval_mean_ante).toFixed(2);
+      if (d.live_record) {
+        const rec = d.live_record;
+        document.getElementById('recordLabel').textContent = rec.label || '直播战绩';
+        document.getElementById('recordTotals').textContent = `${rec.wins ?? 0} 胜 / ${rec.losses ?? 0} 负 / ${rec.aborted ?? 0} 中断`;
+        document.getElementById('winStreak').textContent = rec.win_streak ?? 0;
+        document.getElementById('lossStreak').textContent = rec.loss_streak ?? 0;
+        let note = rec.note || '仅直播展示 · 不计入模型评测';
+        if (rec.previous_label) note += ` · ${rec.previous_label}: ${rec.previous_wins}胜/${rec.previous_losses}负/${rec.previous_aborted}中断`;
+        document.getElementById('recordNote').textContent = note;
+      }
+    } catch (e) {
+      document.getElementById('eval').textContent = '数据连接中断';
+    }
+  }
+  tick(); setInterval(tick, 2000);
+</script>
+</body>
+</html>
